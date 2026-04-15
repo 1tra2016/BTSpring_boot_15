@@ -6,7 +6,6 @@ import javaWeb.ss15.dto.user.RegisterDTO;
 import javaWeb.ss15.dto.user.UserResponse;
 import org.springframework.stereotype.Service;
 
-@Service
 public interface IAuthService {
     UserResponse register(RegisterDTO req);
     JwtResponse login (LoginDTO req);
