@@ -36,7 +36,7 @@ public class AuthServiceImpl implements IAuthService {
         user.setEmail(dto.getEmail());
         user.setPhone(dto.getPhone());
         user.setPassword(passwordEncoder.encode(dto.getPassword()));
-        user.setRole(Role.ROLE_USER);
+        user.setRole(Role.ROLE_CUSTOMER);
 
         user = userRepository.save(user);
         return userMapper.toResponseDTO(user);

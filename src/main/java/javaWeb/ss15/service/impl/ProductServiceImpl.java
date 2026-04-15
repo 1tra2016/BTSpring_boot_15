@@ -13,7 +13,7 @@ import org.springframework.stereotype.Service;
 
 @Service
 @RequiredArgsConstructor
-public class ProductService implements IProductService {
+public class ProductServiceImpl implements IProductService {
     private final ProductRepository productRepo;
     private final ProductMapper  productMapper;
 
